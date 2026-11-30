@@ -23,6 +23,10 @@ h2 { font-size: 1.6rem; margin: 2.5rem 0 1rem; }
 time, footer, nav { font: .875rem 'IBM Plex Mono', monospace; color: var(--muted); }
 .home { border-bottom: 2px solid var(--accent); padding-bottom: 1rem; }
 .home p { color: var(--muted); }
+.hero {
+  display: block; width: 100%; max-width: 30rem; height: auto;
+  margin: 2rem auto 0; border-radius: 8px;
+}
 .posts { list-style: none; padding: 0; }
 .posts li { border-bottom: 1px dashed var(--line); }
 .posts a { display: block; padding: 1.1rem 0; color: inherit; text-decoration: none; }

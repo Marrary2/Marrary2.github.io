@@ -1,5 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import homeImage from '../assets/home.jpg';
 import { SITE } from '../config.js';
 import { getPosts, isoDate } from '../posts.js';
 
@@ -10,6 +12,15 @@ const posts = await getPosts();
     <h1>{SITE.title}</h1>
     <p>{SITE.description}</p>
   </header>
+  <Image
+    class="hero"
+    src={homeImage}
+    alt="A hooded figure typing at a computer terminal built into ancient stone ruins"
+    widths={[480, 768, homeImage.width]}
+    sizes="(max-width: 520px) 100vw, 480px"
+    loading="eager"
+    fetchpriority="high"
+  />
   <h2>Posts</h2>
   <ul class="posts">
     {posts.map((post) => (
