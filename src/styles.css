@@ -1,12 +1,12 @@
 :root {
   color-scheme: light;
   --bg: #f7f6f2; --text: #22252b; --muted: #5f6570; --line: #d9d6cc;
-  --accent: #1f6f5c; --code-bg: #ffffff;
+  --accent: #4169E1; --code-bg: #ffffff;
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
   --bg: #12151b; --text: #e8e9ec; --muted: #9aa1ad; --line: #2a303a;
-  --accent: #7fd1b5; --code-bg: #1a1f27;
+  --accent: #4169E1; --code-bg: #1a1f27;
 }
 :root[data-theme='dark'] .astro-code,
 :root[data-theme='dark'] .astro-code span { color: var(--shiki-dark) !important; }
@@ -15,7 +15,7 @@
   :root:not([data-theme]) {
     color-scheme: dark;
     --bg: #12151b; --text: #e8e9ec; --muted: #9aa1ad; --line: #2a303a;
-    --accent: #7fd1b5; --code-bg: #1a1f27;
+    --accent: #4169E1; --code-bg: #1a1f27;
   }
   :root:not([data-theme]) .astro-code,
   :root:not([data-theme]) .astro-code span { color: var(--shiki-dark) !important; }
