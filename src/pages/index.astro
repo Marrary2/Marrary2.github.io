@@ -6,10 +6,13 @@ import { SITE } from '../config.js';
 import { getPosts, isoDate } from '../posts.js';
 
 const posts = await getPosts();
+// A última palavra e o cursor ficam sempre na mesma linha.
+const words = SITE.title.split(' ');
+const lastWord = words.pop();
 ---
 <Base layout="wide">
   <header class="home">
-    <h1>{SITE.title}</h1>
+    <h1>{words.join(' ')} <span class="nowrap">{lastWord}<span class="cursor" aria-hidden="true"></span></span></h1>
     <p>{SITE.description}</p>
   </header>
   <Image
