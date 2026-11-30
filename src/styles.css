@@ -45,7 +45,11 @@ h1 { font-size: clamp(2rem, 7vw, 3rem); margin: 0 0 .5rem; }
 h2 { font-size: 1.6rem; margin: 2.5rem 0 1rem; }
 time, footer, nav { font: .875rem 'IBM Plex Mono', monospace; color: var(--muted); }
 .home { border-bottom: 2px solid var(--accent); padding-bottom: 1rem; }
-.home p { color: var(--muted); }
+.home h1 { font-size: 4.5rem; }
+.home p { color: var(--muted); font-size: 1.1rem; }
+@media (max-width: 768px) {
+  .home h1 { font-size: 3rem; }
+}
 .hero {
   display: block; width: 100%; max-width: 30rem; height: auto;
   margin: 2rem auto 0; border-radius: 8px;
