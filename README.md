@@ -11,6 +11,7 @@ Precisa do Node.js 22.23.4 ou mais novo.
 ## Personalizar
 
 - Nome, descrição, links e endereço: `src/config.js`
+- Tema claro/escuro: segue o aparelho até o leitor escolher no botão do topo
 - Cores e fontes: `src/styles.css` (fontes carregadas em `src/layouts/Base.astro`)
 
 ## Escrever um post
