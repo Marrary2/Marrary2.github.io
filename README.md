@@ -30,14 +30,14 @@ Imagens vão em `public/images/` e são usadas como `![descrição](/images/foto
 
 ## Publicar
 
-1. No GitHub, crie um repositório público chamado `Marrary2.github.io`.
+1. No GitHub, crie um repositório público chamado `MarraryMoises.github.io`.
 2. Em **Settings → Pages → Source**, escolha **GitHub Actions**.
 3. Nesta pasta:
 
        git init -b main
        git add .
        git commit -m "Primeira versão do blog"
-       git remote add origin https://github.com/Marrary2/Marrary2.github.io.git
+       git remote add origin https://github.com/MarraryMoises/MarraryMoises.github.io.git
        git push -u origin main
 
 Cada `git push` na branch `main` publica o site de novo (acompanhe na aba Actions).
