@@ -11,7 +11,7 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 ---
 <Base title={post.data.title} description={post.data.description}>
-  <nav><a href="/">← Todos os posts</a></nav>
+  <nav><a href="/">← All posts</a></nav>
   <article>
     <h1>{post.data.title}</h1>
     <time datetime={isoDate(post.data.date)}>{isoDate(post.data.date)}</time>
