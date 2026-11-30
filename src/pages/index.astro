@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config.js';
+import { getPosts, isoDate } from '../posts.js';
+
+const posts = await getPosts();
+---
+<Base>
+  <header class="home">
+    <h1>{SITE.title}</h1>
+    <p>{SITE.description}</p>
+  </header>
+  <h2>Posts</h2>
+  <ul class="posts">
+    {posts.map((post) => (
+      <li>
+        <a href={`/posts/${post.id}/`}>
+          <h3>{post.data.title}</h3>
+          <p>{post.data.description}</p>
+          <time datetime={isoDate(post.data.date)}>{isoDate(post.data.date)}</time>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>
