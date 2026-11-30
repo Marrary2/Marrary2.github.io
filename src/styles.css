@@ -77,7 +77,7 @@ footer { display: flex; gap: 1.5rem; padding-block: 2rem; border-top: 1px solid 
 .wide h1, .wide h2, .wide h3 { line-height: 1.6; letter-spacing: 1px; }
 .wide .home h1 { font-size: 4.5rem; margin: .5rem 0 1rem; }
 .wide .home p { font-size: 1.1rem; margin: 0; }
-.wide .hero { max-width: 354px; margin: 0 auto; } /* cerca de 405px de altura */
+.wide .hero { max-width: 450px; margin: 0 auto; } /* cerca de 514px de altura */
 .wide h2 { font-size: 3rem; margin: 2rem 0 1.5rem; }
 .wide .posts { margin: 0; }
 .wide .posts li { margin-bottom: 2rem; padding-bottom: 1rem; }
