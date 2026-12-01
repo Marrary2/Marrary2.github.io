@@ -2,8 +2,11 @@
 const ORIGIN = 'https://giscus.app';
 const section = document.querySelector('.comments');
 
-const theme = () =>
-  document.documentElement.dataset.theme === 'dark' ? 'transparent_dark' : 'light';
+// Temas próprios, em public/: os do giscus com o azul do blog.
+const theme = () => {
+  const mode = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+  return new URL(`/giscus-${mode}.css`, location.origin).href;
+};
 
 const syncTheme = () => {
   const frame = section.querySelector('iframe.giscus-frame');
