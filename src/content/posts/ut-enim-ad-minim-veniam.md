@@ -1,6 +1,7 @@
 ---
 title: "Ut enim ad minim veniam"
 description: "Quis nostrud exercitation ullamco laboris nisi ut aliquip."
+tags: ["RecSys", "AI"]
 date: 2026-11-28
 ---
 

@@ -1,11 +1,14 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import Tags from '../components/Tags.astro';
 import homeImage from '../assets/home.jpg';
 import { SITE } from '../config.js';
-import { getPosts, isoDate } from '../posts.js';
+import { getPosts, isoDate, plainText } from '../posts.js';
 
 const posts = await getPosts();
+const tags = [...new Set(posts.flatMap((post) => post.data.tags))].sort((a, b) => a.localeCompare(b));
+const count = (tag) => posts.filter((post) => post.data.tags.includes(tag)).length;
 // A última palavra e o cursor ficam sempre na mesma linha.
 const words = SITE.title.split(' ');
 const lastWord = words.pop();
@@ -27,15 +30,30 @@ const lastWord = words.pop();
     fetchpriority="high"
   />
   <h2>Posts</h2>
+  <div class="filters" role="search" hidden>
+    <input type="search" id="search" placeholder="Search posts…" aria-label="Search posts" autocomplete="off" />
+    <div class="tags" aria-label="Filter by tag">
+      <button type="button" class="tag" data-tag="" aria-pressed="true">All <span>{posts.length}</span></button>
+      {tags.map((tag) => (
+        <button type="button" class="tag" data-tag={tag} aria-pressed="false">{tag} <span>{count(tag)}</span></button>
+      ))}
+    </div>
+    <p class="sr-only" role="status"></p>
+  </div>
+  <p class="empty" hidden>No posts found.</p>
   <ul class="posts">
     {posts.map((post) => (
-      <li>
+      <li data-tags={JSON.stringify(post.data.tags)} data-text={[post.data.title, post.data.description, ...post.data.tags, plainText(post.body)].join(' ')}>
         <a href={`/posts/${post.id}/`}>
           <h3>{post.data.title}</h3>
           <p>{post.data.description}</p>
           <time datetime={isoDate(post.data.date)}>{isoDate(post.data.date)}</time>
         </a>
+        <Tags tags={post.data.tags} />
       </li>
     ))}
   </ul>
+  <script>
+    import '../search.js';
+  </script>
 </Base>

@@ -6,4 +6,12 @@ export async function getPosts() {
   return posts.sort((a, b) => b.data.date - a.data.date);
 }
 
+// Texto do post sem a marcação Markdown, para a busca.
+export const plainText = (markdown = '') => markdown
+  .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1') // links e imagens: fica só o texto
+  .replace(/^```.*$/gm, ' ') // cercas dos blocos de código
+  .replace(/[#*>|`]/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim();
+
 export const isoDate = (date) => date.toISOString().slice(0, 10);

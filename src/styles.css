@@ -107,3 +107,28 @@ footer { display: flex; gap: 1.5rem; padding-block: 2rem; border-top: 1px solid 
 @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
 
 .mention:hover { color: var(--accent); }
+
+/* Busca e tags */
+.filters { margin-bottom: 2rem; }
+.filters input {
+  width: 100%; padding: .75rem 1rem; font: inherit; color: var(--text);
+  background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px;
+}
+.filters input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tags { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+.tag {
+  font: .8rem/1.4 'IBM Plex Mono', monospace; padding: .3rem .75rem; color: var(--muted);
+  background: transparent; border: 1px solid var(--line); border-radius: 999px;
+  text-decoration: none; cursor: pointer;
+}
+.tag:hover { color: var(--accent); border-color: var(--accent); }
+.tag:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tag[aria-pressed='true'] { color: #fff; background: var(--accent); border-color: var(--accent); }
+.tag span { opacity: .7; margin-left: .25rem; }
+.post-tags { margin: .75rem 0 0; }
+article > .post-tags { margin: -1rem 0 2rem; }
+.empty { color: var(--muted); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.posts .post-tags a.tag { display: inline-block; padding: .3rem .75rem; color: var(--muted); }
+.posts .post-tags a.tag:hover { color: var(--accent); }
+.wide .posts li:not(:has(~ li:not([hidden]))) { border-bottom: 0; }

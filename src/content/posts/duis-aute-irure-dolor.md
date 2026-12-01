@@ -1,6 +1,7 @@
 ---
 title: "Duis aute irure dolor"
 description: "In reprehenderit in voluptate velit esse cillum dolore."
+tags: ["NLP"]
 date: 2026-11-27
 ---
 

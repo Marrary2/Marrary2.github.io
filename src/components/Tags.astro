@@ -1,0 +1,8 @@
+---
+const { tags } = Astro.props;
+---
+{tags.length > 0 && (
+  <div class="tags post-tags">
+    {tags.map((tag) => <a class="tag" href={`/?tag=${encodeURIComponent(tag)}`}>#{tag}</a>)}
+  </div>
+)}

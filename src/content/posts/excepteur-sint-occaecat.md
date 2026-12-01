@@ -1,6 +1,7 @@
 ---
 title: "Excepteur sint occaecat"
 description: "Cupidatat non proident, sunt in culpa qui officia deserunt."
+tags: ["Graph Science", "Computational Social Science"]
 date: 2026-11-26
 ---
 

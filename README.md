@@ -23,6 +23,7 @@ Crie `src/content/posts/nome-do-post.md` (o nome do arquivo vira o endereço):
     description: "Uma frase sobre o post."
     date: 2026-12-01
     draft: false
+    tags: ["NLP", "Search"]
     ---
 
     Texto em Markdown, com $fórmulas$ e blocos de código.
