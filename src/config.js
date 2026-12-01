@@ -8,11 +8,11 @@ export const SITE = {
     { label: 'RSS', href: '/rss.xml' },
   ],
   // Curtidas e comentários (giscus, https://giscus.app).
-  // A seção só aparece nos posts depois que categoryId for preenchido.
+  // Deixe categoryId vazio para ocultar a seção dos posts.
   comments: {
     repo: 'MarraryMoises/marrarymoises.github.io',
     repoId: 'R_kgDOWBMrBA',
     category: 'Announcements',
-    categoryId: '',
+    categoryId: 'DIC_kwDOWBMrBM4DMZVF',
   },
 };
