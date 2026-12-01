@@ -1,7 +1,7 @@
 ---
 title: "Sed ut perspiciatis"
 description: "Unde omnis iste natus error sit voluptatem accusantium."
-tags: ["AI", "NLP"]
+tags: ["AI", "NLP", "LLMs"]
 date: 2026-11-25
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Lorem ipsum dolor sit amet"
 description: "Consectetur adipiscing elit, sed do eiusmod tempor incididunt."
-tags: ["Search"]
+tags: ["Search", "AI Infrastructure"]
 date: 2026-11-29
 ---
 
