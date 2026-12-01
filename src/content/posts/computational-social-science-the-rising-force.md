@@ -1,7 +1,7 @@
 ---
 title: "Computational Social Science the rising force"
 description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
-tags: ["Computational Social Science", "AI"]
+tags: ["Computational Social Science", "AI", "Machine Learning"]
 date: 2026-11-30
 ---
 

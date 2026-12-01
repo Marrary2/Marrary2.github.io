@@ -1,7 +1,7 @@
 ---
 title: "Notes on search, recommender systems, NLP, and graph science"
 description: "How to write posts with text, math, code, and tables. Edit or delete it."
-tags: ["Search", "RecSys", "NLP", "Graph Science"]
+tags: ["Search", "RecSys", "NLP", "Graph Science", "Machine Learning"]
 date: 2026-11-30
 ---
 
