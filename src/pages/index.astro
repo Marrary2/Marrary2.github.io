@@ -13,7 +13,9 @@ const lastWord = words.pop();
 <Base layout="wide">
   <header class="home">
     <h1>{words.join(' ')} <span class="nowrap">{lastWord}<span class="cursor" aria-hidden="true"></span></span></h1>
-    <p>{SITE.description}</p>
+    <p>{SITE.description.split(/(@\w+)/).map((part) => (
+      part.startsWith('@') ? <span class="mention">{part}</span> : part
+    ))}</p>
   </header>
   <Image
     class="hero"
