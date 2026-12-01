@@ -1,0 +1,18 @@
+---
+import { SITE } from '../config.js';
+
+const comments = SITE.comments;
+---
+{comments.categoryId && (
+  <section
+    class="comments"
+    aria-label="Reactions and comments"
+    data-repo={comments.repo}
+    data-repo-id={comments.repoId}
+    data-category={comments.category}
+    data-category-id={comments.categoryId}
+  ></section>
+)}
+<script>
+  import '../comments.js';
+</script>

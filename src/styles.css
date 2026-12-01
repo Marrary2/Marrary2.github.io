@@ -67,6 +67,7 @@ code { font-family: 'IBM Plex Mono', monospace; font-size: .9em; }
 table { display: block; border-collapse: collapse; }
 th, td { border: 1px solid var(--line); padding: .4rem .75rem; text-align: left; }
 blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid var(--accent); color: var(--muted); }
+.comments { margin-block: 3rem 2rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 footer { display: flex; gap: 1.5rem; padding-block: 2rem; border-top: 1px solid var(--line); }
 
 /* Página inicial: mesma largura, espaçamentos e tamanhos do blog de referência. */
